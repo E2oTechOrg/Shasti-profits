@@ -12,36 +12,47 @@ export type LegalDoc = {
   sections: LegalSection[];
 };
 
+// Shared contact details
+const CONTACT_SECTION: LegalSection = {
+  heading: 'Contact Us',
+  bullets: [
+    'Phone / WhatsApp: 95145 99911, 95146 99911',
+    'Email: shastiprofits@gmail.com',
+    'Address: Shasti Profits, Coimbatore Road, Karur, Tamil Nadu',
+  ],
+};
+
 export const legalDocs: Record<string, LegalDoc> = {
   'privacy-policy': {
     slug: 'privacy-policy',
     title: 'Privacy Policy',
-    updated: 'October 2026',
+    updated: 'December 2026',
     intro:
-      'Shasti Profits respects your privacy. This policy explains what information we collect when you use our website or contact us, how we use it, and the choices you have.',
+      'Shasti Profits respects your privacy. This policy explains what information we collect when you use our website or contact us about our educational programs, how we use it, and the choices you have.',
     sections: [
       {
         heading: 'Information We Collect',
         paragraphs: ['We collect only what you choose to share with us, such as:'],
         bullets: [
           'Your name, mobile number and email address when you use our contact form, call us or message us on WhatsApp.',
-          'The contents of your message or enquiry.',
+          'The contents of your message or enquiry about our courses.',
           'Basic technical data such as browser type, device and pages visited, through standard website logs or analytics tools.',
         ],
       },
       {
         heading: 'How We Use Your Information',
         bullets: [
-          'To reply to your enquiries about our educational content.',
-          'To share updates about our educational resources, where you have asked us to.',
+          'To reply to your enquiries and share course information with you.',
+          'To share updates about our educational programs, where you have asked us to.',
           'To improve our website and content.',
           'To meet legal or regulatory obligations.',
         ],
       },
       {
-        heading: 'WhatsApp and Third-Party Services',
+        heading: 'WhatsApp, Advertising and Third-Party Services',
         paragraphs: [
-          'Our contact form opens WhatsApp with your message pre-filled. Once you send it, the message is handled under WhatsApp’s own terms and privacy policy. Our website also embeds Google Maps, which is subject to Google’s privacy policy.',
+          'Our contact form opens WhatsApp with your message pre-filled. Once you send it, the message is handled under WhatsApp’s own terms and privacy policy. Our address links to Google Maps, which opens in a separate window and is subject to Google’s privacy policy.',
+          'We may use analytics and advertising measurement tools (for example, Meta Pixel) and WhatsApp communication tools to understand how people find our website and to respond to enquiries. These providers process data under their own privacy policies. We track course enquiries only, and we do not use your information to make any financial assessment about you.',
         ],
       },
       {
@@ -53,13 +64,13 @@ export const legalDocs: Record<string, LegalDoc> = {
       {
         heading: 'Data Retention and Security',
         paragraphs: [
-          'We keep your information only as long as needed for the purposes above. We take reasonable steps to protect it, but no method of storage or transmission over the internet is completely secure.',
+          'We keep enquiry details only for as long as needed to respond to you and for our legitimate record-keeping, unless the law requires us to keep them longer, and we delete them when you ask us to (subject to legal requirements). We take reasonable steps to protect your information, but no method of storage or transmission over the internet is completely secure.',
         ],
       },
       {
-        heading: 'Your Rights',
+        heading: 'Your Rights and Deletion Requests',
         paragraphs: [
-          'Under applicable Indian data protection law, including the Digital Personal Data Protection Act, 2023, you may ask us to access, correct or delete the personal information we hold about you, or withdraw your consent to its use. Contact us using the details below.',
+          'Under applicable Indian data protection law, including the Digital Personal Data Protection Act, 2023, you may ask us to access, correct or delete the personal information we hold about you, or withdraw your consent to its use. To make a request, contact us using the details below. We will respond within a reasonable time.',
         ],
       },
       {
@@ -72,20 +83,21 @@ export const legalDocs: Record<string, LegalDoc> = {
         heading: 'Changes to This Policy',
         paragraphs: ['We may update this policy from time to time. The latest version will always be available on this page.'],
       },
+      CONTACT_SECTION,
     ],
   },
 
   'terms-of-service': {
     slug: 'terms-of-service',
     title: 'Terms of Service',
-    updated: 'October 2026',
+    updated: 'December 2026',
     intro:
-      'By accessing this website or using our educational resources, you agree to these terms. Please read them carefully.',
+      'By accessing this website or using our educational programs, you agree to these terms. Please read them carefully.',
     sections: [
       {
         heading: 'About Our Services',
         paragraphs: [
-          'Shasti Profits is a financial education platform. We explain concepts relating to the Indian stock market, including technical analysis, price action, institutional methodology, futures and options, and risk management.',
+          'Shasti Profits provides educational programs about stock-market concepts, including Equity, Derivatives, Options, technical analysis, price action, institutional methodology and risk management. We provide education only.',
         ],
       },
       {
@@ -95,19 +107,34 @@ export const legalDocs: Record<string, LegalDoc> = {
       {
         heading: 'Educational Purpose Only',
         paragraphs: [
-          'All content is for general educational and informational purposes only. It is not investment advice, financial advice, a research recommendation, or a recommendation to buy, sell or hold any security or financial instrument.',
+          'All content is for general educational and informational purposes only. It is not investment advice, financial advice, a research recommendation, a trading signal, or a recommendation to buy, sell or hold any security or financial instrument.',
         ],
       },
       {
         heading: 'No Guaranteed Returns',
         paragraphs: [
-          'We make no guarantee of profits, returns or future performance. Past performance does not guarantee future results.',
+          'We make no promise or guarantee of profits, returns or future performance. Securities-market investments are subject to market risks.',
         ],
       },
       {
         heading: 'No Professional Relationship',
         paragraphs: [
-          'Accessing our website or content does not create an adviser-client or any other professional relationship with Shasti Profits. Shasti Profits is not registered with SEBI as an Investment Adviser or Research Analyst.',
+          'Accessing our website or content does not create an adviser-client or any other professional relationship with Shasti Profits.',
+        ],
+      },
+      {
+        heading: 'Enrolment, Payment and Access',
+        bullets: [
+          'Course details (syllabus, format, duration and fee) are shared with you before you enrol or pay.',
+          'Enrolment is confirmed once your payment is received. See our Payment & Refund Policy for payment and refund terms.',
+          'Access to a program is personal to you and lasts for the access period communicated at enrolment.',
+          'For cancellations, see our Cancellation Policy.',
+        ],
+      },
+      {
+        heading: 'Support',
+        paragraphs: [
+          'For help with enrolment, access or payments, contact us using the details at the end of this page.',
         ],
       },
       {
@@ -152,50 +179,51 @@ export const legalDocs: Record<string, LegalDoc> = {
           'These terms are governed by the laws of India. Any dispute is subject to the courts at Karur, Tamil Nadu.',
         ],
       },
+      CONTACT_SECTION,
     ],
   },
 
   disclaimer: {
     slug: 'disclaimer',
-    title: 'Risk Disclaimer',
-    updated: 'October 2026',
+    title: 'Educational Disclaimer',
+    updated: 'December 2026',
     intro:
-      'Shasti Profits – Financial Education & Market Awareness. The information provided on the Shasti Profits website, social media platforms and associated educational channels is intended solely for general educational and informational purposes.',
+      'Shasti Profits provides educational and informational content relating to stock-market concepts, including Equity, Derivatives, Options and financial-market fundamentals. The programs are intended for learning purposes.',
     sections: [
       {
         heading: 'Scope of Our Content',
         paragraphs: [
-          'Shasti Profits aims to provide educational content relating to the Indian financial markets, including stock market fundamentals, technical analysis concepts, market trends, derivatives, futures and options, and risk management principles.',
+          'Our educational content covers stock market fundamentals, technical analysis concepts, market trends, derivatives, futures and options, and risk management principles.',
         ],
       },
       {
-        heading: 'No Investment Advice',
+        heading: 'What We Do Not Provide',
         paragraphs: [
-          'The content provided is not intended to constitute investment advice, financial advice, research recommendations, or a recommendation to buy, sell, or hold any security or financial instrument.',
+          'Shasti Profits does not provide personalised investment advice, stock recommendations, trading signals, buy or sell calls or portfolio-management services. Educational content should not be treated as a recommendation to buy, sell or hold any security or financial instrument.',
         ],
       },
       {
         heading: 'No Guaranteed Returns',
         paragraphs: [
-          'Financial markets are subject to market volatility and uncertainty. Shasti Profits makes no guarantee of profits, returns, accuracy, or future performance from the use of its educational content.',
+          'No profits, returns or financial outcomes are promised or guaranteed. Financial markets are subject to volatility and uncertainty, and Shasti Profits makes no guarantee of accuracy or future performance from the use of its educational content.',
         ],
       },
       {
         heading: 'Market Risk',
         paragraphs: [
-          'Investments and derivatives, particularly futures and options, involve significant financial risk and may result in substantial losses. Participants should understand the risks involved before making any financial decisions.',
+          'Securities-market investments are subject to market risks. Derivatives, particularly futures and options, involve significant financial risk and may result in substantial losses. Learners should understand the risks involved before making any financial decisions.',
         ],
       },
       {
         heading: 'Independent Decisions',
         paragraphs: [
-          'All information should be evaluated independently. Individuals are responsible for their own financial decisions and should consider their financial circumstances, knowledge, and risk tolerance before participating in the financial markets.',
+          'Individuals are responsible for their own financial decisions and should consider their financial circumstances, knowledge and risk tolerance before participating in the financial markets.',
         ],
       },
       {
         heading: 'Accuracy of Information',
         paragraphs: [
-          'Although reasonable care may be taken in preparing educational content, Shasti Profits does not warrant that all information is complete, accurate, or current. Market conditions and related information may change without notice.',
+          'Although reasonable care is taken in preparing educational content, Shasti Profits does not warrant that all information is complete, accurate or current. Market conditions and related information may change without notice.',
         ],
       },
       {
@@ -207,7 +235,7 @@ export const legalDocs: Record<string, LegalDoc> = {
       {
         heading: 'Regulatory Status',
         paragraphs: [
-          'Shasti Profits is not registered with SEBI as an Investment Adviser or Research Analyst. The educational content provided should not be interpreted as a substitute for services requiring registration under applicable securities laws.',
+          'The educational content provided should not be interpreted as a substitute for services requiring registration under applicable securities laws.',
         ],
       },
       {
@@ -223,15 +251,15 @@ export const legalDocs: Record<string, LegalDoc> = {
   'payment-refund-policy': {
     slug: 'payment-refund-policy',
     title: 'Payment & Refund Policy',
-    updated: 'October 2026',
+    updated: 'December 2026',
     intro:
-      'This policy explains how payments for Shasti Profits educational resources are made and when a refund may be considered.',
+      'This policy explains how payments for Shasti Profits educational programs are made and when a refund may be considered.',
     sections: [
       {
         heading: 'Fees and Payments',
         bullets: [
-          'The fee for any educational programme or resource is shared with you before you enrol or pay.',
-          'Payments can be made through [UPI / bank transfer / other methods you accept].',
+          'The fee for any educational program (including applicable taxes, if any) is shared with you before you enrol or pay.',
+          'The accepted payment methods are shared with you when you enrol.',
           'You will receive a confirmation once your payment is received.',
           'Fees are for educational access only. They do not buy investment advice, tips or guaranteed results.',
         ],
@@ -240,43 +268,43 @@ export const legalDocs: Record<string, LegalDoc> = {
         heading: 'When a Refund May Be Considered',
         bullets: [
           'A duplicate or incorrect payment was made.',
-          'We cancel a programme or batch before it starts.',
-          '[Add any other case, for example a request made within X days of payment and before any content is accessed.]',
+          'We cancel a program before it starts.',
+          'Any other request made soon after payment and before the program or its content has been accessed will be reviewed on its merits.',
         ],
       },
       {
         heading: 'When a Refund Is Not Available',
         bullets: [
-          'Change of mind after the programme has started or content has been accessed.',
-          'Dissatisfaction with market outcomes or trading results, since we do not guarantee profits or returns.',
-          'Sessions already attended or material already shared.',
+          'Change of mind after the program has started or its content has been accessed.',
+          'Dissatisfaction with market outcomes or trading results, since we do not promise or guarantee profits or returns.',
         ],
       },
       {
         heading: 'How to Request a Refund',
         paragraphs: [
-          'Message us on WhatsApp or email us with your name, registered mobile number, payment date and amount. Approved refunds are returned to the original payment method within [7 to 10] working days.',
+          'Message us on WhatsApp or email us with your name, registered mobile number, payment date and amount. Approved refunds are returned to the original payment method within a reasonable time after approval.',
         ],
       },
+      CONTACT_SECTION,
     ],
   },
 
   'cancellation-policy': {
     slug: 'cancellation-policy',
     title: 'Cancellation Policy',
-    updated: 'October 2026',
+    updated: 'December 2026',
     intro: 'This policy explains how an enrolment can be cancelled by you or by Shasti Profits.',
     sections: [
       {
         heading: 'Cancellation by You',
         paragraphs: [
-          'You can request cancellation by messaging us on WhatsApp or emailing us with your name and registered mobile number. Requests made [at least X days] before the programme starts are reviewed under our Payment & Refund Policy.',
+          'You can request cancellation by messaging us on WhatsApp or emailing us with your name and registered mobile number. Requests made before the program starts are reviewed under our Payment & Refund Policy.',
         ],
       },
       {
         heading: 'Cancellation by Shasti Profits',
         paragraphs: [
-          'We may cancel or reschedule a session or batch due to low enrolment, trainer unavailability or other unavoidable reasons. In that case you can choose a new date or a refund for the cancelled portion.',
+          'We may cancel or reschedule a program or session due to low enrolment, trainer unavailability or other unavoidable reasons. In that case you can choose a new date or a refund for the cancelled portion.',
         ],
       },
       {
@@ -287,8 +315,9 @@ export const legalDocs: Record<string, LegalDoc> = {
       },
       {
         heading: 'Rescheduling',
-        paragraphs: ['Where possible, you can move to a later batch. Please contact us in advance to arrange this.'],
+        paragraphs: ['Where possible, you can move to a later program or session. Please contact us in advance to arrange this.'],
       },
+      CONTACT_SECTION,
     ],
   },
 };

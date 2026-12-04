@@ -1,13 +1,11 @@
 import {
-  Facebook, Twitter, Instagram, Linkedin,
-  MapPin, Phone, Mail, Globe, ChevronRight, MessageCircle, Heart,
+  Facebook, Instagram,
+  MapPin, Phone, Mail, ChevronRight, Heart,
 } from 'lucide-react';
 
-const WHATSAPP = '919514599911';
 const phones = ['95145 99911', '95146 99911'];
-const MAPS_LINK =
-  'https://www.google.com/maps/search/?api=1&query=' +
-  encodeURIComponent('No.8 Gowripuram Extn 2nd Street Karur 639002');
+const MAPS_QUERY = encodeURIComponent('No.8 Gowripuram Extn 2nd Street Karur 639002');
+const MAPS_LINK = `https://www.google.com/maps/search/?api=1&query=${MAPS_QUERY}`;
 
 const quickLinks = [
   { label: 'Home', href: '#home' },
@@ -20,7 +18,7 @@ const quickLinks = [
 const termsLinks = [
   { label: 'Privacy Policy', href: '/privacy-policy' },
   { label: 'Terms of Service', href: '/terms-of-service' },
-  { label: 'Disclaimer', href: '/disclaimer' },
+  { label: 'Educational Disclaimer', href: '/disclaimer' },
   { label: 'Payment & Refund Policy', href: '/payment-refund-policy' },
   { label: 'Cancellation Policy', href: '/cancellation-policy' },
 ];
@@ -28,8 +26,6 @@ const termsLinks = [
 const headingClass = 'text-white text-lg sm:text-xl font-medium uppercase tracking-wide mb-5';
 const linkClass = 'group flex items-center py-1 text-gray-400 hover:text-shasti-purple transition-colors';
 const chevronClass = 'h-4 w-4 mr-2 shrink-0 transition-transform duration-200 group-hover:translate-x-1';
-const squareBtn =
-  'h-11 w-11 border border-white/20 text-white flex items-center justify-center transition-colors hover:bg-shasti-purple hover:border-shasti-purple';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -42,29 +38,21 @@ const Footer = () => {
           <div>
             <img
               src="/logo.png"
-              alt="Shasti Profits - Future Wealth"
+              alt="Shasti Profits logo"
               className="h-24 sm:h-32 w-auto mb-4 mix-blend-screen"
             />
             <p className="text-gray-400 mb-6 max-w-xs">
-              Equity, Futures and Options educational services. Learn. Analyse. Grow.
+              Stock market education covering Equity, Derivatives and Options.
             </p>
             <div className="flex space-x-4">
               <a href="https://www.facebook.com/profile.php?id=61596286422021" className="text-gray-400 hover:text-shasti-purple transition-colors">
                 <Facebook className="h-5 w-5" />
                 <span className="sr-only">Facebook</span>
               </a>
-              {/* <a href="#!" className="text-gray-400 hover:text-shasti-purple transition-colors">
-                <Twitter className="h-5 w-5" />
-                <span className="sr-only">Twitter</span>
-              </a> */}
               <a href="https://www.instagram.com/shastiprofits/" className="text-gray-400 hover:text-shasti-purple transition-colors">
                 <Instagram className="h-5 w-5" />
                 <span className="sr-only">Instagram</span>
               </a>
-              {/* <a href="#!" className="text-gray-400 hover:text-shasti-purple transition-colors">
-                <Linkedin className="h-5 w-5" />
-                <span className="sr-only">LinkedIn</span>
-              </a> */}
             </div>
           </div>
 
@@ -140,18 +128,15 @@ const Footer = () => {
                   shastiprofits@gmail.com
                 </a>
               </li>
-             
             </ul>
-
-            
           </div>
         </div>
 
         {/* Disclaimer + bottom bar */}
         <div className="border-t border-white/10 pt-6">
           <p className="text-gray-500 text-xs leading-relaxed mb-6">
-            <span className="font-semibold text-gray-400">Important Disclaimer: </span>
-            Shasti Profits provides educational information intended to explain financial market concepts. Content is for general educational purposes only and does not constitute investment advice, research recommendations, buy or sell calls, or an offer to provide regulated financial services. We do not guarantee profits or financial outcomes. Financial markets, particularly futures and options, involve substantial risk and may result in substantial losses. Past performance does not guarantee future results. Individuals should assess their financial situation and risk tolerance, make their own informed decisions, and consult appropriately qualified professionals where necessary.
+            <span className="font-semibold text-gray-400">Educational Disclaimer: </span>
+            Shasti Profits provides educational and informational content relating to stock-market concepts, including Equity, Derivatives, Options and financial-market fundamentals. We do not provide personalised investment advice, stock recommendations, trading signals or portfolio-management services. No profits, returns or financial outcomes are promised or guaranteed. Securities-market investments are subject to market risks. Educational content should not be treated as a recommendation to buy, sell or hold any security.
           </p>
 
           <div className="flex flex-col sm:flex-row justify-between items-center gap-2 text-sm text-gray-400 text-center sm:text-left">
