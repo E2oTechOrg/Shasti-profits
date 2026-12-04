@@ -10,9 +10,9 @@ export const faqItems: FaqItem[] = [
       'Shasti Profits provides educational learning programs on stock-market concepts, including Equity, Derivatives, Options and market fundamentals, through structured learning and educational resources.',
   },
   {
-    question: 'Are you SEBI registered? Do you give buy or sell calls or investment advice?',
+    question: 'Do you give buy or sell calls or investment advice?',
     answer:
-      'No. Shasti Profits is an education-only business and is not a SEBI-registered Investment Adviser or Research Analyst. We do not provide personalised investment advice, stock recommendations, buy or sell calls, trading signals or portfolio-management services. Our content should not be treated as a recommendation to buy, sell or hold any security.',
+      'No. Shasti Profits is an education-only business. We do not provide personalised investment advice, stock recommendations, buy or sell calls, trading signals or portfolio-management services. Our content should not be treated as a recommendation to buy, sell or hold any security.',
   },
   {
     question: 'Do you guarantee profits?',
