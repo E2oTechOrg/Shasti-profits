@@ -15,25 +15,25 @@ const Hero = () => {
           <div className="lg:w-1/2 animate-fade-in-left">
             <div className="inline-flex items-center bg-white/5 backdrop-blur-sm border border-white/10 rounded-full px-4 py-1.5 mb-6">
               <span className="text-xs font-medium text-shasti-purple mr-2">Learn. Analyse. Grow.</span>
-              <span className="text-xs text-gray-300">Financial Education Platform</span>
+              <span className="text-xs text-gray-300">Stock Market Education</span>
               <ChevronRight className="h-4 w-4 text-gray-400 ml-1" />
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-              Your Journey to <span className="text-gradient">Understanding the Stock Market</span> Begins Here
+              <span className="text-gradient">Stock Market Learning</span> with Shasti Profits
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-lg">
-              Shasti Profits helps you understand the Indian stock market through structured learning — technical analysis, price action, derivatives concepts, smart money concepts, institutional methodology and risk + money management.
+              Build your understanding of Equity, Derivatives, Options and financial market fundamentals through structured educational programs.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-              <a href="#features">
+              <a href="#pricing">
                 <Button size="lg" className="bg-shasti-purple hover:bg-shasti-dark-purple text-white px-8 py-6">
-                  Start Learning
+                  Explore Learning Programs
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>
               </a>
               <a href="#contact">
                 <Button variant="outline" size="lg" className="border-gray-700 text-white hover:bg-white/5 py-6">
-                  Contact Us
+                  Enquire About Courses
                   <ArrowUpRight className="ml-2 h-5 w-5" />
                 </Button>
               </a>
@@ -44,22 +44,22 @@ const Hero = () => {
               </div>
               <div className="h-8 w-px bg-gray-700"></div>
               <div>
-                <p className="text-2xl font-bold text-white">Futures &amp; Options</p>
+                <p className="text-2xl font-bold text-white">Derivatives</p>
               </div>
               <div className="h-8 w-px bg-gray-700"></div>
               <div>
-                <p className="text-2xl font-bold text-white">Commodities</p>
+                <p className="text-2xl font-bold text-white">Options</p>
               </div>
             </div>
           </div>
 
           <div className="lg:w-1/2 mt-12 lg:mt-0 animate-fade-in-right">
-  <div className="relative w-full max-w-md sm:max-w-lg lg:max-w-xl mx-auto animate-float">
-    <img
-      src="/stock.webp"
-      alt="Stock market charts and analysis"
-      className="w-full h-[280px] sm:h-[340px] lg:h-[420px] object-cover rounded-xl shadow-2xl border border-white/10"
-    />
+            <div className="relative w-full max-w-md sm:max-w-lg lg:max-w-xl mx-auto animate-float">
+              <img
+                src="/stock.webp"
+                alt="Stock market charts used for educational purposes"
+                className="w-full h-[280px] sm:h-[340px] lg:h-[420px] object-cover rounded-xl shadow-2xl border border-white/10"
+              />
               <div className="absolute -right-6 -bottom-6 bg-shasti-purple/20 backdrop-blur-md rounded-lg p-4 border border-shasti-purple/30 shadow-lg">
                 <div className="flex items-center space-x-3">
                   <div className="h-10 w-10 bg-green-500/20 rounded-full flex items-center justify-center">

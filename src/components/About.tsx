@@ -1,12 +1,12 @@
 import { BookOpen, LineChart, Layers, BarChart3, ShieldCheck, GraduationCap, Target, Eye } from 'lucide-react';
 
 const approach = [
-  { icon: <BookOpen className="h-6 w-6" />, title: 'Research-Based Market Insights', text: 'Analysis of market trends, price movements, and technical indicators.' },
-  { icon: <Layers className="h-6 w-6" />, title: 'Options Trading Analysis', text: 'Insights into stock options, index options, and relevant market setups.' },
-  { icon: <LineChart className="h-6 w-6" />, title: 'Technical Analysis', text: 'Identification of potential entry levels, targets, support, and resistance.' },
-  { icon: <BarChart3 className="h-6 w-6" />, title: 'Institutional Methodology', text: 'Understanding institutional positioning to assess potential support and resistance zones.' },
-  { icon: <ShieldCheck className="h-6 w-6" />, title: 'Risk Management', text: 'Emphasis on stop-loss discipline, position sizing, and responsible capital management.' },
-  { icon: <GraduationCap className="h-6 w-6" />, title: 'Trader Education', text: 'Encouraging informed decisions, patience, and disciplined trading habits.' },
+  { icon: <BookOpen className="h-6 w-6" />, title: 'Market Fundamentals', text: 'Understand how equities, indices and market participants work, along with basic market terminology.' },
+  { icon: <Layers className="h-6 w-6" />, title: 'Derivatives & Options Concepts', text: 'Learn the basics of futures and options, including strike price, premium, expiry and contract characteristics.' },
+  { icon: <LineChart className="h-6 w-6" />, title: 'Technical Analysis Education', text: 'Learn how charts, price patterns, support and resistance are studied and explained.' },
+  { icon: <BarChart3 className="h-6 w-6" />, title: 'Market Structure & Volume', text: 'Understand institutional methodology, volume and market structure as educational concepts.' },
+  { icon: <ShieldCheck className="h-6 w-6" />, title: 'Risk Awareness', text: 'Learn about stop-loss concepts, position sizing and capital preservation principles.' },
+  { icon: <GraduationCap className="h-6 w-6" />, title: 'Disciplined Learning', text: 'Encouraging informed decisions, patience and disciplined habits through structured learning.' },
 ];
 
 const About = () => (
@@ -21,22 +21,22 @@ const About = () => (
       <div className="text-center max-w-3xl mx-auto mb-16">
         <p className="animate-on-scroll text-shasti-purple text-sm font-medium uppercase tracking-widest mb-3">About Us – Shasti Profits</p>
         <h2 className="animate-on-scroll text-3xl md:text-5xl font-bold mb-4 text-gradient" style={{ transitionDelay: '100ms' }}>
-          Your Partner in Smarter Market Decisions
+          Learn the Stock Market, One Concept at a Time
         </h2>
         <div className="animate-on-scroll reveal-line mx-auto mb-8" style={{ transitionDelay: '200ms' }} />
         <p className="animate-on-scroll text-gray-300 text-lg leading-relaxed mb-5" style={{ transitionDelay: '250ms' }}>
-          Welcome to Shasti Profits, a stock market research and trading education platform dedicated to helping traders make more informed decisions in the Indian financial markets.
+          Shasti Profits provides educational learning programs covering stock-market concepts and terminology. Learning topics include Equity, Derivatives, Options and market fundamentals.
         </p>
         <p className="animate-on-scroll text-gray-400 text-lg leading-relaxed" style={{ transitionDelay: '350ms' }}>
-          We focus on market research, technical analysis, price action, derivatives concepts, smart money concepts, institutional methodology and risk + money management, with insights to identify potential trading opportunities across Nifty &amp; Indices, Stock Futures &amp; Options, Equities, and selected MCX Commodity Markets.
+          Our programs are designed to help learners understand technical analysis, price action, derivatives concepts, institutional methodology and risk management principles. Please contact us for the syllabus, format, duration and fees of each program.
         </p>
       </div>
 
       {/* Approach */}
       <div className="max-w-6xl mx-auto mb-20">
-        <h3 className="animate-on-scroll text-2xl md:text-3xl font-bold text-center text-white mb-4">Our Approach</h3>
+        <h3 className="animate-on-scroll text-2xl md:text-3xl font-bold text-center text-white mb-4">Our Educational Approach</h3>
         <p className="animate-on-scroll text-gray-400 text-center max-w-3xl mx-auto mb-12" style={{ transitionDelay: '100ms' }}>
-          At Shasti Profits, we believe that successful trading requires more than just identifying an opportunity. It requires proper research, disciplined execution, risk management, and continuous learning.
+          We believe that understanding the market starts with solid knowledge, risk awareness, disciplined habits and continuous learning.
         </p>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {approach.map((a, i) => (
@@ -61,36 +61,36 @@ const About = () => (
           <Target className="h-8 w-8 text-shasti-purple mb-4" />
           <h3 className="text-2xl font-semibold text-white mb-3">Our Mission</h3>
           <p className="text-gray-400">
-            Our mission is to make market research and trading insights more accessible, understandable, and practical for traders by promoting knowledge, discipline, and responsible risk management.
+            To empower individuals with financial knowledge and promote a better understanding of stock market concepts through educational content and responsible learning.
           </p>
         </div>
         <div className="animate-on-scroll reveal-right card-lift bg-white/5 border border-white/10 rounded-xl p-8" style={{ transitionDelay: '120ms' }}>
           <Eye className="h-8 w-8 text-shasti-purple mb-4" />
           <h3 className="text-2xl font-semibold text-white mb-3">Our Vision</h3>
           <p className="text-gray-400">
-            To build a trusted trading research and education community where individuals can develop a better understanding of financial markets and improve their decision-making skills through structured analysis and continuous learning.
+            To build a trusted education community where individuals can develop a better understanding of financial markets and improve their decision-making skills through structured learning.
           </p>
         </div>
       </div>
 
       {/* Why choose + philosophy */}
       <div className="max-w-3xl mx-auto text-center">
-        <h3 className="animate-on-scroll text-2xl md:text-3xl font-bold mb-4 text-gradient">Why Choose Shasti Profits?</h3>
+        <h3 className="animate-on-scroll text-2xl md:text-3xl font-bold mb-4 text-gradient">Why Learn with Shasti Profits?</h3>
         <p className="animate-on-scroll text-gray-300 text-lg mb-8" style={{ transitionDelay: '100ms' }}>
-          We aim to provide clear, structured market analysis with a focus on transparency, discipline, and risk awareness. Our objective is to help traders understand market opportunities and risks rather than rely on speculation or emotional decisions.
+          We aim to provide clear, structured market education with a focus on transparency, discipline and risk awareness — helping you understand market concepts and risks rather than rely on speculation or emotional decisions.
         </p>
         <div className="animate-on-scroll reveal-scale rounded-2xl border border-shasti-purple/30 bg-shasti-purple/10 px-6 py-8 mb-8" style={{ transitionDelay: '200ms' }}>
           <p className="text-xs uppercase tracking-widest text-shasti-purple mb-3">Our Philosophy</p>
           <p className="text-2xl md:text-3xl font-semibold text-white leading-snug">
-            Research First. <span className="shimmer-text">Risk Management Always.</span> Trade with Discipline.
+            Knowledge First. <span className="shimmer-text">Discipline Always.</span> Learn Continuously.
           </p>
         </div>
         <p className="animate-on-scroll text-gray-300 mb-8" style={{ transitionDelay: '300ms' }}>
-          Join the Shasti Profits community and take a more informed approach to understanding the stock market.
+          Explore our learning programs and build your understanding of the stock market, one step at a time.
         </p>
         <a href="#contact" className="animate-on-scroll inline-block" style={{ transitionDelay: '350ms' }}>
           <span className="btn-glow inline-flex items-center rounded-md bg-shasti-purple hover:bg-shasti-dark-purple text-white px-8 py-3 font-medium transition-colors">
-            Contact Us
+            Enquire About Courses
           </span>
         </a>
       </div>

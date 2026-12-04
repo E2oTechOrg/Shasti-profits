@@ -13,15 +13,15 @@ const CTA = () => {
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-8 md:p-12 text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6 animate-fade-in">
-            Ready to <span className="text-gradient">understand the market</span> better?
+            Ready to <span className="text-gradient">learn about the stock market</span>?
           </h2>
           <p className="text-gray-300 text-lg mb-8 max-w-2xl mx-auto animate-fade-in" style={{ animationDelay: '0.2s' }}>
-            Explore financial market concepts with Shasti Profits and build your understanding one step at a time.
+            Explore our stock market learning programs and ask us for course details — syllabus, format, duration and fees.
           </p>
           <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-4 animate-fade-in" style={{ animationDelay: '0.4s' }}>
             <a href="#contact">
               <Button size="lg" className="bg-shasti-purple hover:bg-shasti-dark-purple text-white px-8 py-6 w-full sm:w-auto">
-                Contact Us
+                Get Course Details
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
             </a>
@@ -39,7 +39,7 @@ const CTA = () => {
             </a>
           </div>
           <p className="mt-6 text-sm text-gray-400 animate-fade-in" style={{ animationDelay: '0.6s' }}>
-            Educational content only. No guaranteed returns or investment advice.
+            Shasti Profits provides educational content only. We do not provide investment advice, stock recommendations or trading signals, and we are not a SEBI-registered Investment Adviser or Research Analyst. No profits or returns are promised or guaranteed. Securities-market investments are subject to market risks.
           </p>
         </div>
       </div>
