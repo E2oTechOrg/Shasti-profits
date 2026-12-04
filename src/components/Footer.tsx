@@ -13,7 +13,7 @@ const quickLinks = [
   { label: 'Home', href: '#home' },
   { label: 'About Us', href: '#about' },
   { label: 'What You Learn', href: '#features' },
-  { label: 'How It Works', href: '##how-it-works' },
+  { label: 'How It Works', href: '#how-it-works' },
   { label: 'Contact Us', href: '#contact' },
 ];
 
@@ -49,22 +49,22 @@ const Footer = () => {
               Equity, Futures and Options educational services. Learn. Analyse. Grow.
             </p>
             <div className="flex space-x-4">
-              <a href="#!" className="text-gray-400 hover:text-shasti-purple transition-colors">
+              <a href="https://www.facebook.com/profile.php?id=61596286422021" className="text-gray-400 hover:text-shasti-purple transition-colors">
                 <Facebook className="h-5 w-5" />
                 <span className="sr-only">Facebook</span>
               </a>
-              <a href="#!" className="text-gray-400 hover:text-shasti-purple transition-colors">
+              {/* <a href="#!" className="text-gray-400 hover:text-shasti-purple transition-colors">
                 <Twitter className="h-5 w-5" />
                 <span className="sr-only">Twitter</span>
-              </a>
-              <a href="#!" className="text-gray-400 hover:text-shasti-purple transition-colors">
+              </a> */}
+              <a href="https://www.instagram.com/shastiprofits/" className="text-gray-400 hover:text-shasti-purple transition-colors">
                 <Instagram className="h-5 w-5" />
                 <span className="sr-only">Instagram</span>
               </a>
-              <a href="#!" className="text-gray-400 hover:text-shasti-purple transition-colors">
+              {/* <a href="#!" className="text-gray-400 hover:text-shasti-purple transition-colors">
                 <Linkedin className="h-5 w-5" />
                 <span className="sr-only">LinkedIn</span>
-              </a>
+              </a> */}
             </div>
           </div>
 
