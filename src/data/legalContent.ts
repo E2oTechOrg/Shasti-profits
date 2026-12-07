@@ -97,7 +97,7 @@ export const legalDocs: Record<string, LegalDoc> = {
       {
         heading: 'About Our Services',
         paragraphs: [
-          'Shasti Profits provides educational programs about stock-market concepts, including Equity, Derivatives, Options, technical analysis, price action, institutional methodology and risk management. We provide education only.',
+          'Shasti Profits provides educational programs about stock-market concepts, including Equity, Derivative - Futures & Options, technical analysis, price action, institutional methodology and risk management. We provide education only.',
         ],
       },
       {
@@ -188,12 +188,12 @@ export const legalDocs: Record<string, LegalDoc> = {
     title: 'Educational Disclaimer',
     updated: 'December 2026',
     intro:
-      'Shasti Profits provides educational and informational content relating to stock-market concepts, including Equity, Derivatives, Options and financial-market fundamentals. The programs are intended for learning purposes.',
+      'Shasti Profits provides educational and informational content relating to stock-market concepts, including Equity, Derivative - Futures & Options and financial-market fundamentals. The programs are intended for learning purposes.',
     sections: [
       {
         heading: 'Scope of Our Content',
         paragraphs: [
-          'Our educational content covers stock market fundamentals, technical analysis concepts, market trends, derivatives, futures and options, and risk management principles.',
+          'Our educational content covers stock market fundamentals, technical analysis concepts, market trends, Derivative - Futures & Options, and risk management principles.',
         ],
       },
       {
@@ -211,7 +211,7 @@ export const legalDocs: Record<string, LegalDoc> = {
       {
         heading: 'Market Risk',
         paragraphs: [
-          'Securities-market investments are subject to market risks. Derivatives, particularly futures and options, involve significant financial risk and may result in substantial losses. Learners should understand the risks involved before making any financial decisions.',
+          'Securities-market investments are subject to market risks. Derivative - Futures & Options involve significant financial risk and may result in substantial losses. Learners should understand the risks involved before making any financial decisions.',
         ],
       },
       {

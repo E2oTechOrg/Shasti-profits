@@ -2,7 +2,7 @@ import { BookOpen, LineChart, Layers, BarChart3, ShieldCheck, GraduationCap, Tar
 
 const approach = [
   { icon: <BookOpen className="h-6 w-6" />, title: 'Market Fundamentals', text: 'Understand how equities, indices and market participants work, along with basic market terminology.' },
-  { icon: <Layers className="h-6 w-6" />, title: 'Derivatives & Options Concepts', text: 'Learn the basics of futures and options, including strike price, premium, expiry and contract characteristics.' },
+  { icon: <Layers className="h-6 w-6" />, title: 'Derivative - Futures & Options Concepts', text: 'Learn the basics of futures and options, including strike price, premium, expiry and contract characteristics.' },
   { icon: <LineChart className="h-6 w-6" />, title: 'Technical Analysis Education', text: 'Learn how charts, price patterns, support and resistance are studied and explained.' },
   { icon: <BarChart3 className="h-6 w-6" />, title: 'Market Structure & Volume', text: 'Understand institutional methodology, volume and market structure as educational concepts.' },
   { icon: <ShieldCheck className="h-6 w-6" />, title: 'Risk Awareness', text: 'Learn about stop-loss concepts, position sizing and capital preservation principles.' },
@@ -25,10 +25,10 @@ const About = () => (
         </h2>
         <div className="animate-on-scroll reveal-line mx-auto mb-8" style={{ transitionDelay: '200ms' }} />
         <p className="animate-on-scroll text-gray-300 text-lg leading-relaxed mb-5" style={{ transitionDelay: '250ms' }}>
-          Shasti Profits provides educational learning programs covering stock-market concepts and terminology. Learning topics include Equity, Derivatives, Options and market fundamentals.
+          Shasti Profits provides educational learning programs covering stock-market concepts and terminology. Learning topics include Equity, Derivative - Futures & Options and market fundamentals.
         </p>
         <p className="animate-on-scroll text-gray-400 text-lg leading-relaxed" style={{ transitionDelay: '350ms' }}>
-          Our programs are designed to help learners understand technical analysis, price action, derivatives concepts, institutional methodology and risk management principles. Please contact us for the syllabus, format, duration and fees of each program.
+          Our programs are designed to help learners understand technical analysis, price action, Derivative - Futures & Options concepts, institutional methodology and risk management principles. Please contact us for the syllabus, format, duration and fees of each program.
         </p>
       </div>
 

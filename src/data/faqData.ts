@@ -7,7 +7,7 @@ export const faqItems: FaqItem[] = [
   {
     question: 'What is Shasti Profits?',
     answer:
-      'Shasti Profits provides educational learning programs on stock-market concepts, including Equity, Derivatives, Options and market fundamentals, through structured learning and educational resources.',
+      'Shasti Profits provides educational learning programs on stock-market concepts, including Equity, Derivative - Futures & Options and market fundamentals, through structured learning and educational resources.',
   },
   {
     question: 'Do you give buy or sell calls or investment advice?',
@@ -22,12 +22,12 @@ export const faqItems: FaqItem[] = [
   {
     question: 'What topics do you cover?',
     answer:
-      'Stock market fundamentals, market terminology, technical analysis, price action, derivatives and options concepts (such as strike price and expiry), institutional methodology, and risk management principles such as position sizing and risk-reward.',
+      'Stock market fundamentals, market terminology, technical analysis, price action, Derivative - Futures & Options concepts (such as strike price and expiry), institutional methodology, and risk management principles such as position sizing and risk-reward.',
   },
   {
     question: 'Who is this for?',
     answer:
-      'Anyone who wants to understand the stock market better — from complete beginners to learners who want to explore technical analysis and derivatives concepts.',
+      'Anyone who wants to understand the stock market better — from complete beginners to learners who want to explore technical analysis and Derivative - Futures & Options concepts.',
   },
   {
     question: 'Where can I get the syllabus, format, duration and fees of a program?',
