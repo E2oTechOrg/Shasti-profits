@@ -49,7 +49,7 @@ const Navbar = () => {
           <img src="/logo-emblem.png" alt="Shasti Profits logo" className="h-12 w-auto mix-blend-screen" />
           <span className="leading-tight">
             <span className="block text-xl font-bold text-white">Shasti Profits</span>
-            <span className="block text-[10px] tracking-[0.3em] text-shasti-purple uppercase">Future Wealth</span>
+            <span className="block text-[10px] tracking-[0.3em] text-shasti-purple uppercase">Stock Market Education</span>
           </span>
         </a>
 
