@@ -8,7 +8,7 @@ const phones = ['95145 99911', '95146 99911'];
 const MAPS_QUERY = encodeURIComponent('No.8 Gowripuram Extn 2nd Street Karur 639002');
 const MAPS_LINK = `https://www.google.com/maps/search/?api=1&query=${MAPS_QUERY}`;
 
-const services = ['Equity', 'Derivatives & Options', 'Not sure yet'];
+const services = ['Equity', 'Derivative - Futures & Options', 'Not sure yet'];
 
 type FormState = {
   name: string;

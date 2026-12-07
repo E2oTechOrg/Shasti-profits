@@ -42,7 +42,7 @@ const Footer = () => {
               className="h-24 sm:h-32 w-auto mb-4 mix-blend-screen"
             />
             <p className="text-gray-400 mb-6 max-w-xs">
-              Stock market education covering Equity, Derivatives and Options.
+              Stock market education covering Equity, Derivative - Futures & Options.
             </p>
             <div className="flex space-x-4">
               <a href="https://www.facebook.com/profile.php?id=61596286422021" className="text-gray-400 hover:text-shasti-purple transition-colors">
@@ -136,7 +136,7 @@ const Footer = () => {
         <div className="border-t border-white/10 pt-6">
           <p className="text-gray-500 text-xs leading-relaxed mb-6">
             <span className="font-semibold text-gray-400">Educational Disclaimer: </span>
-            Shasti Profits provides educational and informational content relating to stock-market concepts, including Equity, Derivatives, Options and financial-market fundamentals. We do not provide personalised investment advice, stock recommendations, trading signals or portfolio-management services. No profits, returns or financial outcomes are promised or guaranteed. Securities-market investments are subject to market risks. Educational content should not be treated as a recommendation to buy, sell or hold any security.
+            Shasti Profits provides educational and informational content relating to stock-market concepts, including Equity, Derivative - Futures & Options and financial-market fundamentals. We do not provide personalised investment advice, stock recommendations, trading signals or portfolio-management services. No profits, returns or financial outcomes are promised or guaranteed. Securities-market investments are subject to market risks. Educational content should not be treated as a recommendation to buy, sell or hold any security.
           </p>
 
           <div className="flex flex-col sm:flex-row justify-between items-center gap-2 text-sm text-gray-400 text-center sm:text-left">

@@ -20,7 +20,7 @@ export const features: Feature[] = [
   },
   {
     icon: <Layers className="h-6 w-6" />,
-    title: 'Derivatives & Options Concepts',
+    title: 'Derivative - Futures & Options Concepts',
     description: 'Explore the fundamentals of futures and options, including call and put options, strike price, option premiums, expiry, time decay and contract characteristics.',
   },
   {

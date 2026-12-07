@@ -22,7 +22,7 @@ const Hero = () => {
               Learn How the <span className="text-gradient">Stock Market Really Works</span>
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-lg">
-              Structured lessons on Equity, Derivatives and Options — explained in simple language, with a strong focus on risk awareness and discipline.
+              Structured lessons on Equity, Derivative - Futures & Options - explained in simple language, with a strong focus on risk awareness and discipline.
             </p>
             <ul className="mb-8 space-y-2">
               {['Step-by-step learning programs', 'Simple, easy-to-follow explanations', 'Risk awareness and trading discipline'].map((t) => (
@@ -54,11 +54,7 @@ const Hero = () => {
               </div>
               <div className="h-8 w-px bg-gray-700"></div>
               <div>
-                <p className="text-2xl font-bold text-white">Derivatives</p>
-              </div>
-              <div className="h-8 w-px bg-gray-700"></div>
-              <div>
-                <p className="text-2xl font-bold text-white">Options</p>
+                <p className="text-2xl font-bold text-white">Derivative - Futures & Options</p>
               </div>
             </div>
             {/* <p className="mt-6 text-xs text-gray-400 max-w-md">
