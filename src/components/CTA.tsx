@@ -39,7 +39,7 @@ const CTA = () => {
             </a>
           </div>
           <p className="mt-6 text-sm text-gray-400 animate-fade-in" style={{ animationDelay: '0.6s' }}>
-            Shasti Profits provides educational content only. We do not provide investment advice, stock recommendations or trading signals, and we are not a SEBI-registered Investment Adviser or Research Analyst. No profits or returns are promised or guaranteed. Securities-market investments are subject to market risks.
+            Shasti Profits provides educational content only. We do not provide investment advice, stock recommendations or trading signals. No profits or returns are promised or guaranteed. Securities-market investments are subject to market risks.
           </p>
         </div>
       </div>

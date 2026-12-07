@@ -1,15 +1,14 @@
 import { useState } from 'react';
 import type { ChangeEvent, FormEvent } from 'react';
 import { Button } from '@/components/ui/button';
-import { MapPin, Phone, Mail, Globe, Send, Navigation } from 'lucide-react';
+import { MapPin, Phone, Mail, Send } from 'lucide-react';
 
 const WHATSAPP_NUMBER = '919791399911';
 const phones = ['95145 99911', '95146 99911'];
 const MAPS_QUERY = encodeURIComponent('No.8 Gowripuram Extn 2nd Street Karur 639002');
 const MAPS_LINK = `https://www.google.com/maps/search/?api=1&query=${MAPS_QUERY}`;
-const MAPS_EMBED = `https://www.google.com/maps?q=${MAPS_QUERY}&output=embed`;
 
-const services = ['Equity', 'Futures & Options','Commodities', 'Not sure yet'];
+const services = ['Equity', 'Derivative - Futures & Options', 'Not sure yet'];
 
 type FormState = {
   name: string;
@@ -66,12 +65,12 @@ const ContactSection = () => {
     if (!validate()) return;
 
     const text = [
-      '*New enquiry from website*',
+      '*Course enquiry from website*',
       '',
       `*Name:* ${form.name.trim()}`,
       `*Mobile:* ${form.phone.trim()}`,
       form.email.trim() ? `*Email:* ${form.email.trim()}` : null,
-      `*Interested in:* ${form.service}`,
+      `*Course interest:* ${form.service}`,
       `*Message:* ${form.message.trim()}`,
     ]
       .filter(Boolean)
@@ -110,7 +109,7 @@ const ContactSection = () => {
             className="animate-on-scroll text-gray-300 text-base sm:text-lg"
             style={{ transitionDelay: '250ms' }}
           >
-            Have a question about our Equity, Futures and Options educational services? Reach out to us.
+            Have a question about our stock market learning programs? Reach out and we will share the course details with you.
           </p>
         </div>
 
@@ -122,7 +121,7 @@ const ContactSection = () => {
             className="order-1 lg:order-2 animate-on-scroll reveal-right bg-white/5 border border-white/10 rounded-xl p-5 sm:p-8 space-y-4 sm:space-y-5 h-fit"
           >
             <div>
-              <h3 className="text-white text-xl font-semibold">Send us a message</h3>
+              <h3 className="text-white text-xl font-semibold">Enquire About Courses</h3>
               <p className="text-gray-400 text-sm mt-1">
                 Your enquiry will open in WhatsApp, ready to send.
               </p>
@@ -176,7 +175,7 @@ const ContactSection = () => {
                 {errors.email && <p className="text-red-400 text-xs mt-1">{errors.email}</p>}
               </div>
               <div>
-                <label htmlFor="service" className={labelClass}>Interested in</label>
+                <label htmlFor="service" className={labelClass}>Course interest</label>
                 <select
                   id="service"
                   name="service"
@@ -201,7 +200,7 @@ const ContactSection = () => {
                 rows={4}
                 value={form.message}
                 onChange={handleChange}
-                placeholder="How can we help you?"
+                placeholder="Which course would you like to know about?"
                 className={`${inputClass} resize-none`}
               />
               {errors.message && <p className="text-red-400 text-xs mt-1">{errors.message}</p>}
@@ -213,8 +212,14 @@ const ContactSection = () => {
               className="btn-glow w-full bg-[#25D366] hover:bg-[#1ebe5b] text-white"
             >
               <Send className="h-4 w-4 mr-2" />
-              Submit
+              Send Enquiry
             </Button>
+
+            <p className="text-gray-400 text-xs leading-relaxed">
+              By submitting, you agree to be contacted about our educational programs and to our{' '}
+              <a href="/privacy-policy" className="text-shasti-purple hover:underline">Privacy Policy</a>.
+              We do not provide investment advice, stock tips or trading signals.
+            </p>
           </form>
 
           {/* Contact details */}
@@ -232,9 +237,6 @@ const ContactSection = () => {
                 <p className="text-gray-400 text-sm sm:text-base">
                   Shasti Profits,<br />Coimbatore Road,<br />Karur
                 </p>
-                {/* <span className="inline-flex items-center gap-1 text-shasti-purple text-sm mt-2">
-                  <Navigation className="h-3.5 w-3.5" /> Open in Google Maps
-                </span> */}
               </div>
             </a>
 
@@ -298,28 +300,6 @@ const ContactSection = () => {
             </div>
           </div>
         </div>
-
-        {/* Map, full width below */}
-        {/* <div className="mt-8 lg:mt-12 animate-on-scroll relative rounded-xl overflow-hidden border border-white/10 h-[300px] sm:h-[360px] lg:h-[420px]">
-          <iframe
-            title="Shasti Profits location"
-            src={MAPS_EMBED}
-            className="w-full h-full border-0"
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          ></iframe>
-          <a
-            href={MAPS_LINK}
-            target="_blank"
-            rel="noreferrer"
-            className="absolute bottom-3 left-3 right-3 sm:left-auto sm:right-4 sm:bottom-4"
-          >
-            <Button className="btn-glow w-full sm:w-auto bg-shasti-purple hover:bg-shasti-purple/90 text-white shadow-lg">
-              <Navigation className="h-4 w-4 mr-2" />
-              Get Directions
-            </Button>
-          </a>
-        </div> */}
       </div>
     </section>
   );

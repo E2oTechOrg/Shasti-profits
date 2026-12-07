@@ -33,12 +33,12 @@ export const pricingPlans: PricingPlan[] = [
   },
   {
     name: 'Futures & Options',
-    description: 'Understand derivatives concepts along with risk management principles.',
+    description: 'Understand Derivative - Futures & Options concepts along with risk management principles.',
     features: [
       'Futures and options fundamentals',
       'Call and put options, strike price',
       'Option premiums, expiry and time decay',
-      'Institutional methodology concepts in derivatives',
+      'Institutional methodology concepts in Derivative - Futures & Options',
       'Position sizing and risk-reward',
       'Capital preservation principles',
     ],

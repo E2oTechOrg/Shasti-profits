@@ -7,12 +7,12 @@ export const faqItems: FaqItem[] = [
   {
     question: 'What is Shasti Profits?',
     answer:
-      'Shasti Profits provides educational learning programs on stock-market concepts, including Equity, Derivatives, Options and market fundamentals, through structured learning and educational resources.',
+      'Shasti Profits provides educational learning programs on stock-market concepts, including Equity, Derivative - Futures & Options and market fundamentals, through structured learning and educational resources.',
   },
   {
-    question: 'Are you SEBI registered? Do you give buy or sell calls or investment advice?',
+    question: 'Do you give buy or sell calls or investment advice?',
     answer:
-      'No. Shasti Profits is an education-only business and is not a SEBI-registered Investment Adviser or Research Analyst. We do not provide personalised investment advice, stock recommendations, buy or sell calls, trading signals or portfolio-management services. Our content should not be treated as a recommendation to buy, sell or hold any security.',
+      'No. Shasti Profits is an education-only business. We do not provide personalised investment advice, stock recommendations, buy or sell calls, trading signals or portfolio-management services. Our content should not be treated as a recommendation to buy, sell or hold any security.',
   },
   {
     question: 'Do you guarantee profits?',
@@ -22,12 +22,12 @@ export const faqItems: FaqItem[] = [
   {
     question: 'What topics do you cover?',
     answer:
-      'Stock market fundamentals, market terminology, technical analysis, price action, derivatives and options concepts (such as strike price and expiry), institutional methodology, and risk management principles such as position sizing and risk-reward.',
+      'Stock market fundamentals, market terminology, technical analysis, price action, Derivative - Futures & Options concepts (such as strike price and expiry), institutional methodology, and risk management principles such as position sizing and risk-reward.',
   },
   {
     question: 'Who is this for?',
     answer:
-      'Anyone who wants to understand the stock market better — from complete beginners to learners who want to explore technical analysis and derivatives concepts.',
+      'Anyone who wants to understand the stock market better — from complete beginners to learners who want to explore technical analysis and Derivative - Futures & Options concepts.',
   },
   {
     question: 'Where can I get the syllabus, format, duration and fees of a program?',

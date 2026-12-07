@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight, ChevronRight } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, ChevronRight, Check, BookOpen } from 'lucide-react';
 import { Button } from "@/components/ui/button";
 
 const Hero = () => {
@@ -14,18 +14,28 @@ const Hero = () => {
         <div className="flex flex-col lg:flex-row items-center">
           <div className="lg:w-1/2 animate-fade-in-left">
             <div className="inline-flex items-center bg-white/5 backdrop-blur-sm border border-white/10 rounded-full px-4 py-1.5 mb-6">
-              <span className="text-xs font-medium text-shasti-purple mr-2">Learn. Analyse. Grow.</span>
+              <span className="text-xs font-medium text-shasti-purple mr-2">Learn. Understand. Stay Disciplined.</span>
               <span className="text-xs text-gray-300">Stock Market Education</span>
               <ChevronRight className="h-4 w-4 text-gray-400 ml-1" />
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-              <span className="text-gradient">Stock Market Learning</span> with Shasti Profits
+              Learn How the <span className="text-gradient">Stock Market Really Works</span>
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-lg">
-              Build your understanding of Equity, Derivatives, Options and financial market fundamentals through structured educational programs.
+              Structured lessons on Equity, Derivative - Futures & Options - explained in simple language, with a strong focus on risk awareness and discipline.
             </p>
+            <ul className="mb-8 space-y-2">
+              {['Step-by-step learning programs', 'Simple, easy-to-follow explanations', 'Risk awareness and trading discipline'].map((t) => (
+                <li key={t} className="flex items-center text-gray-300">
+                  <span className="mr-3 flex h-5 w-5 items-center justify-center rounded-full bg-shasti-purple/20">
+                    <Check className="h-3.5 w-3.5 text-shasti-purple" />
+                  </span>
+                  {t}
+                </li>
+              ))}
+            </ul>
             <div className="flex flex-col sm:flex-row gap-4">
-              <a href="#pricing">
+              <a href="#features">
                 <Button size="lg" className="bg-shasti-purple hover:bg-shasti-dark-purple text-white px-8 py-6">
                   Explore Learning Programs
                   <ArrowRight className="ml-2 h-5 w-5" />
@@ -33,7 +43,7 @@ const Hero = () => {
               </a>
               <a href="#contact">
                 <Button variant="outline" size="lg" className="border-gray-700 text-white hover:bg-white/5 py-6">
-                  Enquire About Courses
+                  Get Course Details
                   <ArrowUpRight className="ml-2 h-5 w-5" />
                 </Button>
               </a>
@@ -44,13 +54,12 @@ const Hero = () => {
               </div>
               <div className="h-8 w-px bg-gray-700"></div>
               <div>
-                <p className="text-2xl font-bold text-white">Derivatives</p>
-              </div>
-              <div className="h-8 w-px bg-gray-700"></div>
-              <div>
-                <p className="text-2xl font-bold text-white">Options</p>
+                <p className="text-2xl font-bold text-white">Derivative - Futures & Options</p>
               </div>
             </div>
+            {/* <p className="mt-6 text-xs text-gray-400 max-w-md">
+              Educational content only. No stock tips, trading signals or guaranteed returns.
+            </p> */}
           </div>
 
           <div className="lg:w-1/2 mt-12 lg:mt-0 animate-fade-in-right">
@@ -62,14 +71,12 @@ const Hero = () => {
               />
               <div className="absolute -right-6 -bottom-6 bg-shasti-purple/20 backdrop-blur-md rounded-lg p-4 border border-shasti-purple/30 shadow-lg">
                 <div className="flex items-center space-x-3">
-                  <div className="h-10 w-10 bg-green-500/20 rounded-full flex items-center justify-center">
-                    <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
-                    </svg>
+                  <div className="h-10 w-10 bg-shasti-purple/20 rounded-full flex items-center justify-center">
+                    <BookOpen className="h-6 w-6 text-shasti-purple" />
                   </div>
                   <div>
                     <p className="text-xs text-gray-400">Our Philosophy</p>
-                    <p className="text-lg font-bold text-green-500">Learn Continuously</p>
+                    <p className="text-lg font-bold text-white">Learn Continuously</p>
                   </div>
                 </div>
               </div>
@@ -81,8 +88,8 @@ const Hero = () => {
                     </svg>
                   </div>
                   <div>
-                    <p className="text-xs text-gray-400">Always</p>
-                    <p className="text-lg font-bold text-white">Discipline</p>
+                    <p className="text-xs text-gray-400">Our Focus</p>
+                    <p className="text-lg font-bold text-white">Risk Awareness</p>
                   </div>
                 </div>
               </div>
